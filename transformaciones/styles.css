@@ -1,0 +1,41 @@
+body {
+    background: #020617;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin: 20px;
+    color: #facc15;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.box {
+    width: 80px;
+    height: 80px;
+    background: #facc15;
+    margin: 10px auto;
+    transition: 1s;
+}
+
+button {
+    background: #22c55e;
+    border: none;
+    padding: 8px;
+    color: white;
+    cursor: pointer;
+}
